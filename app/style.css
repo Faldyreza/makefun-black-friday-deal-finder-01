@@ -194,6 +194,7 @@ select:focus { outline: 2px solid var(--amber); }
 }
 .save-line { font-size: 13.5px; color: var(--muted); }
 .badge {
+  align-self: flex-start;
   display: inline-block;
   font-size: 12px;
   font-weight: 800;

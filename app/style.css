@@ -260,11 +260,18 @@ footer {
 @media (max-width: 640px) {
   .brand h1 { font-size: 24px; }
   .masthead { padding: 16px 14px 12px; }
+  .masthead-inner { flex-direction: column; align-items: stretch; }
+  .masthead-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+  }
+  .stat { min-width: 0; }
   main { padding: 0 12px 32px; }
-  .stat { min-width: 0; flex: 1; padding: 6px 8px; }
   .stat strong { font-size: 18px; }
   .controls-row { flex-direction: column; align-items: stretch; }
   .controls-row label { width: 100%; }
+  .search-wrap { flex: none; }
   .reset-btn { width: 100%; }
   .deals { grid-template-columns: 1fr; }
   .sale-price { font-size: 26px; }

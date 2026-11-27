@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BARGAIN RADAR — Real Black Friday Deals, Checked Live</title>
+<meta name="description" content="A Black Friday and Cyber Monday deal finder with real deals checked at the store on 28 Nov 2026. Every price verified, every discount recomputed, every verdict honest.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="brand">
+      <span class="radar-dot" aria-hidden="true"></span>
+      <div>
+        <h1>BARGAIN RADAR</h1>
+        <p class="tagline">Real Black Friday deals, checked live — no inflated prices, no guesswork.</p>
+      </div>
+    </div>
+    <div class="masthead-stats" id="masthead-stats" aria-live="polite">
+      <div class="stat"><strong id="stat-deals">–</strong><span>deals checked</span></div>
+      <div class="stat"><strong id="stat-true">–</strong><span>true lows</span></div>
+      <div class="stat"><strong id="stat-strong">–</strong><span>strong prices</span></div>
+      <div class="stat"><strong id="stat-saved">–</strong><span>total savings</span></div>
+    </div>
+  </div>
+  <p class="checked-line">All prices read at the store on <strong id="checked-date">28 Nov 2026</strong> · Sale prices verified against usual prices · Discounts recomputed from both prices</p>
+</header>
+
+<main>
+  <section class="controls" aria-label="Find a deal">
+    <div class="controls-row">
+      <label class="search-wrap">
+        <span class="visually-hidden">Search deals</span>
+        <input type="search" id="search" placeholder="Search a product — try “AirPods”, “TV”, “Lego”… " autocomplete="off">
+      </label>
+      <label>Category
+        <select id="filter-category">
+          <option value="">All categories</option>
+        </select>
+      </label>
+      <label>Store
+        <select id="filter-store">
+          <option value="">All stores</option>
+        </select>
+      </label>
+      <label>Min. discount
+        <select id="filter-discount">
+          <option value="0">Any discount</option>
+          <option value="10">10% or more</option>
+          <option value="20">20% or more</option>
+          <option value="30">30% or more</option>
+          <option value="50">50% or more</option>
+        </select>
+      </label>
+      <label>Verdict
+        <select id="filter-verdict">
+          <option value="">Any verdict</option>
+          <option value="true-low">True lows only</option>
+          <option value="strong-price">Strong prices only</option>
+          <option value="routine-sale">Routine sales only</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="discount-desc">Biggest discount</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+          <option value="verdict">Best verdict first</option>
+          <option value="savings-desc">Biggest saving ($)</option>
+        </select>
+      </label>
+      <button type="button" id="reset" class="reset-btn">Reset</button>
+    </div>
+    <p class="result-line" id="result-line" aria-live="polite">Loading deals…</p>
+  </section>
+
+  <section class="deals" id="deals" aria-label="Deals"></section>
+
+  <section class="empty" id="empty" hidden>
+    <h2>No deals match that search</h2>
+    <p>Try a different word, a wider category, or a lower discount.</p>
+    <button type="button" id="reset-empty" class="reset-btn">Show all deals</button>
+  </section>
+
+  <section class="how">
+    <h2>How we check a deal</h2>
+    <ol>
+      <li><strong>Read the price at the store.</strong> Every sale price and usual price on this page was read at the named store (or in a deals source that names the store) on 28 Nov 2026. A deal we could not verify is not listed.</li>
+      <li><strong>Recompute the discount.</strong> The % off is worked out from the two prices, not copied from a banner. If the two prices do not support the claimed discount, the deal is dropped.</li>
+      <li><strong>Give an honest verdict.</strong> <span class="badge badge-true-low">TRUE LOW</span> means the lowest price we could find evidence for. <span class="badge badge-strong-price">STRONG PRICE</span> means well below the usual price. <span class="badge badge-routine-sale">ROUTINE SALE</span> means a small or familiar discount — still a deal, just not a bargain to rush for.</li>
+      <li><strong>Show the receipt.</strong> Each card names where its price was read and when, so you can check it yourself before you buy.</li>
+    </ol>
+    <p class="how-note">Prices change fast on Black Friday weekend. The store page is the final word — if it shows a different price, the deal has moved on.</p>
+  </section>
+</main>
+
+<footer>
+  <p>BARGAIN RADAR — built for make.fun’s “Build the best real Black Friday deal finder” bounty. Deals checked 28 Nov 2026 (WIT). Prices in USD; store links open in a new tab.</p>
+</footer>
+
+<script type="module" src="./app.js"></script>
+</body>
+</html>
